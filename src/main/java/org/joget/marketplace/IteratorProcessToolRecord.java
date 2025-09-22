@@ -178,7 +178,7 @@ public class IteratorProcessToolRecord extends DefaultApplicationPlugin{
                         debug(properties, getClass().getName(),  "Executing tool [" + processToolPropertyName + "] - [" + className + "]");
 
                         //inject additional variables into the plugin
-                        propertiesMapWithRecordID.put("data", recordIdMap);
+                        propertiesMapWithRecordID.put("dataMap", recordIdMap);
                         propertiesMapWithRecordID.put("workflowAssignment", assignment);
                         propertiesMapWithRecordID.put("appDef", appDef);
                         propertiesMapWithRecordID.put("pluginManager", pluginManager);

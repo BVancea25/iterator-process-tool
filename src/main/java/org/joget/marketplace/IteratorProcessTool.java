@@ -205,7 +205,7 @@ public class IteratorProcessTool extends DefaultApplicationPlugin implements Plu
                                 Map propertiesMapWithHashParsed = IteratorProcessToolUtility.replaceValueHashMap(propertiesMap, "", assignment, (Map)iteratorRecord, datalist);
 
                                 //inject additional variables into the plugin
-                                propertiesMapWithHashParsed.put("data", iteratorRecord);
+                                propertiesMapWithHashParsed.put("dataMap", iteratorRecord);
                                 propertiesMapWithHashParsed.put("workflowAssignment", assignment);
                                 propertiesMapWithHashParsed.put("appDef", appDef);
                                 propertiesMapWithHashParsed.put("pluginManager", pluginManager);
